@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>User Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 400px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        h2 {
+            color: #333;
+        }
+        form {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+            box-sizing: border-box;
+        }
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+        hr {
+            margin: 20px 0;
+            border: none;
+            border-top: 1px solid #ddd;
+        }
+        .login-link {
+            text-align: center;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <h2>User Registration</h2>
+
+    <!-- Registration Form -->
+    <!-- Form submits to RegisterUserServlet using POST method -->
+    <form action="RegisterUserServlet" method="post">
+
+        <!-- Username Field -->
+        <label for="userName">Username:</label>
+        <input type="text" name="userName" id="userName" required
+               placeholder="Enter a unique username">
+
+        <!-- Password Field (type="password" hides input) -->
+        <label for="password">Password:</label>
+        <input type="password" name="password" id="password" required
+               placeholder="Enter your password">
+
+        <!-- Country Field -->
+        <label for="country">Country:</label>
+        <input type="text" name="country" id="country" required
+               placeholder="Enter your country">
+
+        <hr>
+
+        <!-- Submit Button -->
+        <input type="submit" value="Register Me">
+
+    </form>
+
+    <div class="login-link">
+        <p>Already have an account? <a href="login.html">Login here</a></p>
+    </div>
+
+</body>
+</html>

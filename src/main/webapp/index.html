@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>User Authentication System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            color: #333;
+        }
+        .description {
+            color: #666;
+            margin-bottom: 30px;
+        }
+        .button-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 18px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        .btn-login {
+            background-color: #2196F3;
+            color: white;
+        }
+        .btn-login:hover {
+            background-color: #1976D2;
+        }
+        .btn-register {
+            background-color: #4CAF50;
+            color: white;
+        }
+        .btn-register:hover {
+            background-color: #45a049;
+        }
+        .features {
+            margin-top: 40px;
+            text-align: left;
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 5px;
+        }
+        .features h3 {
+            margin-top: 0;
+        }
+        .features ul {
+            padding-left: 20px;
+        }
+        .features li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+    <h1>User Authentication System</h1>
+
+    <p class="description">
+        A complete registration and login application using Java Servlets,
+        JDBC, and Oracle Database. Built with MVC architecture pattern.
+    </p>
+
+    <div class="button-container">
+        <a href="login.html" class="btn btn-login">Login</a>
+        <a href="register.html" class="btn btn-register">Register</a>
+    </div>
+
+    <div class="features">
+        <h3>Features</h3>
+        <ul>
+            <li>User Registration with username, password, and country</li>
+            <li>Secure Login with credential validation</li>
+            <li>Oracle Database integration via JDBC</li>
+            <li>PreparedStatement for secure queries</li>
+            <li>Primary key constraint (unique usernames)</li>
+            <li>MVC (Model-View-Controller) architecture</li>
+        </ul>
+
+        <h3>Tech Stack</h3>
+        <ul>
+            <li>Java Servlets (javax.servlet)</li>
+            <li>JDBC (Java Database Connectivity)</li>
+            <li>Oracle Database</li>
+            <li>HTML5 / CSS3</li>
+        </ul>
+    </div>
+
+</body>
+</html>
